@@ -1,0 +1,5 @@
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/CMakeFiles/speaker_verification.dir
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/CMakeFiles/edit_cache.dir
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/CMakeFiles/rebuild_cache.dir
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/_deps/nlohmann_json-build/CMakeFiles/edit_cache.dir
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/_deps/nlohmann_json-build/CMakeFiles/rebuild_cache.dir

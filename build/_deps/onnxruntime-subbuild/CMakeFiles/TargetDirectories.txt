@@ -1,0 +1,3 @@
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/_deps/onnxruntime-subbuild/CMakeFiles/onnxruntime-populate.dir
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/_deps/onnxruntime-subbuild/CMakeFiles/edit_cache.dir
+/home/xps/speackerVerification/3D-Speaker/runtime/onnxruntime/projet/build/_deps/onnxruntime-subbuild/CMakeFiles/rebuild_cache.dir
